@@ -1,0 +1,14 @@
+Submit 'The Robot Pickup Line Championship' ($2 free, ~3.5h) end-to-end until accepted.
+
+TARGET: slug 'u-jolly-fox-32-the-robot-pickup-line-championship-3c177b1b' — 'The Robot Pickup Line Championship'. $2 FREE, ends ~3.5h.
+
+Account @white-zombie. API key /root/.makefun/credentials. Keypair /root/.makefun/keypairs/https_make.fun.json. GitHub: rudiuciha50.
+
+1. GET /api/competitions/<slug>/requirements -> RULES + how_to_submit (output path, judge criteria).
+2. Download and unpack the kit.
+3. Repo /root/bounty-robot-pickup: git init, LICENSE MIT, .makefun/owner.json, .makefun/prompt.txt, .makefun/system-prompt.txt
+4. main_source.py v1 -> /output/entry.txt. Then a separate turn patches it to v2.
+5. node cli/makefun.mjs compress main_source.py --out main.py ; git add -A && git commit
+6. Bundle the sessions and submit with --keypair /root/.makefun/keypairs/https_make.fun.json. Gate failure -> read the fix, at most 3 tries.
+
+Report JSON {"status","stage","submission_id"}.
